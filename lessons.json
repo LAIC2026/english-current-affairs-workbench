@@ -1,0 +1,537 @@
+[
+  {
+    "id": "spring-festival",
+    "title": "A Festival That Brings Generations Together",
+    "subtitle": "Spring Festival is a living tradition shared by families and communities.",
+    "sourceTitle": "UNESCO inscribes Spring Festival on intangible cultural heritage list",
+    "sourceOrg": "State Council of China · Xinhua",
+    "sourceDate": "2024-12-05",
+    "sourceUrl": "https://english.www.gov.cn/english.www.gov.cn/news/202412/05/content_WS6750dd47c6d0868f4e8edab6.html",
+    "topics": ["Chinese culture", "Education & culture", "World society"],
+    "level": "A2",
+    "audience": "KET · Upper primary",
+    "minutes": 3,
+    "grammar": {
+      "name": "Present simple passive",
+      "note": "Use am / is / are + past participle when the action or result is more important than the person doing it.",
+      "examples": ["are shared"]
+    },
+    "paragraphs": [
+      [
+        "Spring Festival celebrates the start of the traditional lunar new year in China.",
+        "Families meet for reunions and pray for good fortune.",
+        "Communities also organize public celebrations."
+      ],
+      [
+        "These customs are part of a living tradition.",
+        "Knowledge and customs are shared across generations in families and communities.",
+        "UNESCO added the Spring Festival to its Representative List of the Intangible Cultural Heritage of Humanity in 2024."
+      ],
+      [
+        "The festival links the past with the present.",
+        "It also gives people time to strengthen family and community ties."
+      ]
+    ],
+    "vocabulary": [
+      {"word": "mark", "part": "verb", "en": "to show that an important time or event has begun", "zh": "标志；纪念", "example": "The first day of the year marks a new beginning."},
+      {"word": "gather", "part": "verb", "en": "to come together in one place", "zh": "聚集；团聚", "example": "Families gather for a special meal."},
+      {"word": "custom", "part": "noun", "en": "a traditional way of doing something", "zh": "习俗", "example": "Sharing food is a custom in many cultures."},
+      {"word": "generation", "part": "noun", "en": "people of a similar age in a family or society", "zh": "一代人", "example": "The story was passed from one generation to the next."},
+      {"word": "tie", "part": "noun", "en": "a connection between people or groups", "zh": "联系；纽带", "example": "The festival can strengthen family ties."}
+    ],
+    "map": {
+      "kind": "Sequence",
+      "description": "The map follows the article from the New Year celebration, through family and community customs, to traditions passed between generations.",
+      "nodes": [
+        {"x": 90, "y": 135, "w": 155, "h": 82, "label": "Lunar New Year", "detail": "Spring Festival marks the new year"},
+        {"x": 285, "y": 135, "w": 155, "h": 82, "label": "Family customs", "detail": "Reunions and prayers for good fortune"},
+        {"x": 480, "y": 135, "w": 155, "h": 82, "label": "Community events", "detail": "Public celebrations bring people together"},
+        {"x": 675, "y": 135, "w": 130, "h": 82, "label": "Living heritage", "detail": "The past connects with today"}
+      ],
+      "edges": [[0,1],[1,2],[2,3]]
+    },
+    "questions": [
+      {"type": "choice", "question": "Which family customs does the article mention?", "options": ["Reunions and prayers for good fortune", "Building schools together", "Watching space satellites"], "answer": 0, "explanation": "The first paragraph says families meet for reunions and pray for good fortune."},
+      {"type": "choice", "question": "What does the article say is shared across generations?", "options": ["Only food", "Knowledge and customs", "Weather reports"], "answer": 1, "explanation": "The source says traditional knowledge and customs are passed down through families, communities, and education."},
+      {"type": "short", "question": "How can the festival connect people?", "model": "It brings relatives and communities together and helps strengthen their ties.", "explanation": "Accept answers that mention family gatherings, community celebrations, or stronger social ties."},
+      {"type": "grammar", "question": "Complete the sentence. “Knowledge and skills ___ across generations.”", "options": ["is shared", "are shared", "shares"], "answer": 1, "explanation": "“Knowledge and skills” is plural, so the present simple passive uses “are + past participle”."}
+    ]
+  },
+  {
+    "id": "arts-in-learning",
+    "title": "How Culture Can Enrich Learning",
+    "subtitle": "UNESCO guidance links arts education with creativity and respect for diversity.",
+    "sourceTitle": "UNESCO Framework for Culture and Arts Education: Implementation guidance",
+    "sourceOrg": "UNESCO",
+    "sourceDate": "2025-09-29",
+    "sourceUrl": "https://www.unesco.org/en/articles/unesco-framework-culture-and-arts-education-implementation-guidance",
+    "topics": ["Education & culture", "World society"],
+    "level": "B1",
+    "audience": "PET · Junior secondary",
+    "minutes": 4,
+    "grammar": {
+      "name": "Modal verb can",
+      "note": "Use can + base verb to talk about ability or possibility. Do not add “to” after can.",
+      "examples": ["can be", "can help", "can feel"]
+    },
+    "paragraphs": [
+      [
+        "Culture and the arts can be part of learning in many ways.",
+        "UNESCO says they support inclusive, equitable, and high-quality education."
+      ],
+      [
+        "Culture and the arts can nurture creativity, critical thinking, and respect for cultural diversity.",
+        "However, many countries have not systematically included culture and the arts across all levels of education."
+      ],
+      [
+        "In 2025, UNESCO published guidance on including culture and the arts in formal, non-formal, and informal education throughout life.",
+        "It offers advice to help countries create learning policies and environments that fit their context.",
+        "The guidance also encourages countries to work together towards education that includes everyone."
+      ]
+    ],
+    "vocabulary": [
+      {"word": "creativity", "part": "noun", "en": "the ability to make or think of new things", "zh": "创造力", "example": "Art projects can give students a chance to use their creativity."},
+      {"word": "respect", "part": "verb", "en": "to accept that someone or something is valuable", "zh": "尊重", "example": "We should respect traditions that are different from our own."},
+      {"word": "guidance", "part": "noun", "en": "advice about what to do", "zh": "指导；指引", "example": "The school gave teachers guidance for the new project."},
+      {"word": "formal", "part": "adjective", "en": "organized according to official rules or systems", "zh": "正式的；正规的", "example": "A classroom lesson is part of formal education."},
+      {"word": "community", "part": "noun", "en": "people who live in the same area or share an interest", "zh": "社区；群体", "example": "The museum worked with the local community."}
+    ],
+    "map": {
+      "kind": "Problem & solution",
+      "description": "The article identifies a gap in education and shows how UNESCO guidance can help connect culture with learning.",
+      "nodes": [
+        {"x": 80, "y": 125, "w": 190, "h": 100, "label": "Problem", "detail": "Culture and arts are not regularly included in many education systems"},
+        {"x": 325, "y": 125, "w": 190, "h": 100, "label": "UNESCO guidance", "detail": "Connect culture with lessons and learning beyond school"},
+        {"x": 570, "y": 70, "w": 205, "h": 100, "label": "In the classroom", "detail": "Use art and heritage that fit local communities"},
+        {"x": 570, "y": 205, "w": 205, "h": 100, "label": "For learners", "detail": "Build creativity, careful thinking, and respect"}
+      ],
+      "edges": [[0,1],[1,2],[1,3]]
+    },
+    "questions": [
+      {"type": "choice", "question": "What can culture and the arts nurture?", "options": ["Creativity, critical thinking, and respect for diversity", "Only faster reading", "Competition between communities"], "answer": 0, "explanation": "UNESCO says culture and the arts nurture creativity, critical thinking, and respect for cultural diversity."},
+      {"type": "choice", "question": "What is one problem UNESCO describes?", "options": ["Many schools have too many art lessons", "Culture and arts are not regularly included in many education systems", "Students do not like stories"], "answer": 1, "explanation": "The article says many countries have not included culture and the arts regularly at all education levels."},
+      {"type": "short", "question": "Name one way culture can support learning.", "model": "It can help students develop creativity, careful thinking, or respect for cultural differences.", "explanation": "Any one of these learning benefits is acceptable."},
+      {"type": "grammar", "question": "Choose the correct sentence.", "options": ["Arts education can helps learners.", "Arts education can help learners.", "Arts education can to help learners."], "answer": 1, "explanation": "A modal verb such as “can” is followed by the base form “help”."}
+    ]
+  },
+  {
+    "id": "teen-movement",
+    "title": "Why Teenagers Need More Chances to Move",
+    "subtitle": "WHO data points to the role of schools, safe routes, and public spaces.",
+    "sourceTitle": "One in four adolescents worldwide reported no active days in the previous week",
+    "sourceOrg": "World Health Organization (WHO)",
+    "sourceDate": "2026-11-04",
+    "sourceUrl": "https://www.who.int/news/item/04-11-2026-one-in-four-adolescents-worldwide-reported-no-active-days-in-the-previous-week",
+    "topics": ["Health", "Education & culture", "World society"],
+    "level": "B1",
+    "audience": "PET · Junior secondary",
+    "minutes": 4,
+    "grammar": {
+      "name": "Comparatives",
+      "note": "Use a comparative form with “than” to compare two people or groups.",
+      "examples": ["more often than"]
+    },
+    "paragraphs": [
+      [
+        "A World Health Organization (WHO) report says about one in four adolescents aged 11–17 had no day with at least 60 minutes of activity during the previous week.",
+        "On average, young people were active on 2.7 days, and only 14% reported activity every day."
+      ],
+      [
+        "The findings came from 389 surveys in 140 countries and territories.",
+        "Girls reported no active days more often than boys in the study."
+      ],
+      [
+        "The report says movement is shaped by daily surroundings.",
+        "Safe routes, school activities, public spaces, and screen habits can all make a difference.",
+        "WHO is asking schools, transport planners, sports groups, and health services to make activity safer and easier to access."
+      ]
+    ],
+    "vocabulary": [
+      {"word": "adolescent", "part": "noun", "en": "a young person who is developing from a child into an adult", "zh": "青少年", "example": "The survey asked adolescents about their daily activity."},
+      {"word": "average", "part": "noun", "en": "a number that represents a typical amount", "zh": "平均数；平均水平", "example": "The average was just over two active days each week."},
+      {"word": "survey", "part": "noun", "en": "a set of questions used to collect information", "zh": "调查", "example": "The health survey included students from many countries."},
+      {"word": "surroundings", "part": "noun", "en": "the places and conditions around a person", "zh": "周围环境", "example": "Safe surroundings can make walking easier."},
+      {"word": "access", "part": "noun", "en": "the opportunity or right to use something", "zh": "使用机会；可及性", "example": "The park gives children access to an open space."}
+    ],
+    "map": {
+      "kind": "Problem & solution",
+      "description": "The map separates the activity gap, conditions that shape movement, and the actions WHO recommends.",
+      "nodes": [
+        {"x": 70, "y": 125, "w": 190, "h": 105, "label": "Finding", "detail": "About 1 in 4 adolescents had no active day in the previous week"},
+        {"x": 325, "y": 65, "w": 190, "h": 105, "label": "What shapes activity", "detail": "School, safe routes, public spaces, and screen habits"},
+        {"x": 325, "y": 205, "w": 190, "h": 105, "label": "Unequal experience", "detail": "Girls reported no active days more often than boys"},
+        {"x": 580, "y": 125, "w": 195, "h": 105, "label": "Possible response", "detail": "Make everyday movement safer and easier to access"}
+      ],
+      "edges": [[0,1],[0,2],[1,3],[2,3]]
+    },
+    "questions": [
+      {"type": "choice", "question": "How many days were adolescents active on average?", "options": ["2.7 days", "5.7 days", "All seven days"], "answer": 0, "explanation": "The WHO release reports an average of 2.7 active days per week."},
+      {"type": "choice", "question": "Which factor does the report say can shape movement?", "options": ["Safe routes", "Favourite colours", "The number of books at home"], "answer": 0, "explanation": "The article names safe routes, school activities, public spaces, and screen habits."},
+      {"type": "short", "question": "Give one action that could make it easier for young people to be active.", "model": "Schools can offer more activities, or communities can provide safer walking and cycling routes.", "explanation": "Accept an answer that gives a practical opportunity or a safer environment for movement."},
+      {"type": "grammar", "question": "Complete the comparison. “Girls reported no active days ___ boys.”", "options": ["more often than", "most often", "often as"], "answer": 0, "explanation": "A comparative expression uses “more often than” to compare two groups."}
+    ]
+  },
+  {
+    "id": "el-nino-satellite",
+    "title": "Following Warm Waves Across the Pacific",
+    "subtitle": "A satellite tracks changes in ocean height that can signal El Niño.",
+    "sourceTitle": "NASA-European Sea Level Mission Homes in on El Niño",
+    "sourceOrg": "NASA Jet Propulsion Laboratory (JPL)",
+    "sourceDate": "2026-05-27",
+    "sourceUrl": "https://www.jpl.nasa.gov/news/nasa-european-sea-level-mission-homes-in-on-el-nino/",
+    "topics": ["Science", "Environment", "World society"],
+    "level": "B2",
+    "audience": "PET · Extension reading",
+    "minutes": 5,
+    "grammar": {
+      "name": "Cause clauses with because",
+      "note": "Use “because” to introduce the reason for a result. The reason clause can come first or second.",
+      "examples": ["Because water expands as it warms"]
+    },
+    "paragraphs": [
+      [
+        "NASA and European partners use the Sentinel-6 Michael Freilich satellite to measure ocean height around the world.",
+        "It maps the ocean every ten days."
+      ],
+      [
+        "In 2026, the satellite observed a large area of warm water moving east across the equatorial Pacific.",
+        "These moving areas are called Kelvin waves, and they often appear before El Niño."
+      ],
+      [
+        "Because water expands as it warms, a higher sea surface can show that ocean water is getting warmer.",
+        "When several warm waves build up near South America over a number of months, an El Niño event can develop."
+      ],
+      [
+        "El Niño can bring heavier rain to some places and less rain to others.",
+        "By watching ocean changes, scientists can improve forecasts and help communities prepare."
+      ]
+    ],
+    "vocabulary": [
+      {"word": "satellite", "part": "noun", "en": "a machine sent into space to collect or send information", "zh": "卫星", "example": "The satellite measures the height of the ocean."},
+      {"word": "equatorial", "part": "adjective", "en": "connected with the area around the Earth's equator", "zh": "赤道附近的", "example": "Warm water moved across the equatorial Pacific."},
+      {"word": "expand", "part": "verb", "en": "to become larger in size or amount", "zh": "膨胀；扩大", "example": "Water expands as it gets warmer."},
+      {"word": "forecast", "part": "noun", "en": "a statement about what is likely to happen, especially the weather", "zh": "预测；预报", "example": "A better forecast can help a town prepare for heavy rain."},
+      {"word": "develop", "part": "verb", "en": "to begin to happen or grow over time", "zh": "形成；发展", "example": "An El Niño event can develop over several months."}
+    ],
+    "map": {
+      "kind": "Process",
+      "description": "This map follows the observation and development sequence described in the NASA story.",
+      "nodes": [
+        {"x": 70, "y": 130, "w": 165, "h": 92, "label": "Satellite observes", "detail": "Ocean height is measured every 10 days"},
+        {"x": 270, "y": 130, "w": 165, "h": 92, "label": "Warm wave moves", "detail": "A Kelvin wave travels east across the Pacific"},
+        {"x": 470, "y": 130, "w": 165, "h": 92, "label": "Water builds up", "detail": "Several warm waves can gather near South America"},
+        {"x": 670, "y": 130, "w": 145, "h": 92, "label": "El Niño may develop", "detail": "Rainfall patterns can change"}
+      ],
+      "edges": [[0,1],[1,2],[2,3]]
+    },
+    "questions": [
+      {"type": "choice", "question": "What does the Sentinel-6 satellite measure?", "options": ["Ocean height", "Forest sounds", "Mountain temperature"], "answer": 0, "explanation": "The article says Sentinel-6 measures and maps ocean height."},
+      {"type": "choice", "question": "Why can a higher sea surface signal warmer water?", "options": ["Warm water expands", "The satellite pulls water upward", "Rain stops moving"], "answer": 0, "explanation": "Water expands as it warms, so its surface can rise."},
+      {"type": "short", "question": "How can satellite observations help communities?", "model": "They can improve forecasts so communities have more information and time to prepare.", "explanation": "The source says observations can improve forecasts of weather extremes and help communities prepare."},
+      {"type": "grammar", "question": "Choose the sentence that gives the reason first.", "options": ["A higher sea surface can signal warmer water because water expands as it warms.", "Because water expands as it warms, a higher sea surface can signal warmer water.", "Water expands as it warms, a higher sea surface because."], "answer": 1, "explanation": "“Because” introduces the reason clause at the beginning of the sentence."}
+    ]
+  },
+  {
+    "id": "unep-cooperation",
+    "title": "Small Actions, Shared Environmental Progress",
+    "subtitle": "UNEP reports how agreements, protected spaces, and monitoring can support nature.",
+    "sourceTitle": "UNEP Annual Report: Global cooperation delivered environmental gains in 2025",
+    "sourceOrg": "UN Environment Programme (UNEP)",
+    "sourceDate": "2026-02-11",
+    "sourceUrl": "https://www.unep.org/en/news-and-stories/press-release/unep-annual-report-global-cooperation-delivered-environmental-gains",
+    "topics": ["Environment", "Science", "World society"],
+    "level": "B1",
+    "audience": "PET · Junior secondary",
+    "minutes": 4,
+    "grammar": {
+      "name": "Present simple passive",
+      "note": "Use am / is / are + past participle to focus on what happens to a person or thing.",
+      "examples": ["are now protected"]
+    },
+    "paragraphs": [
+      [
+        "In February 2026, the UN Environment Programme (UNEP) shared examples of environmental progress supported by countries working together.",
+        "At a UN environment meeting, countries adopted 11 resolutions and three decisions."
+      ],
+      [
+        "An agreement to protect biodiversity on the high seas entered into force in January 2026.",
+        "UNEP also reported that more than 170,000 square kilometres of natural spaces are now protected or managed more sustainably.",
+        "These places are expected to benefit about 2.3 million people."
+      ],
+      [
+        "Monitoring can also lead to practical action.",
+        "UNEP's methane programme sent leak alerts to governments in 36 countries, and at least 19 leaks were repaired after alerts.",
+        "Together, shared rules, science, and local action can help protect nature."
+      ]
+    ],
+    "vocabulary": [
+      {"word": "agreement", "part": "noun", "en": "a decision or promise made by two or more groups", "zh": "协议；协定", "example": "Countries reached an agreement to protect the sea."},
+      {"word": "biodiversity", "part": "noun", "en": "the variety of plants and animals in a place or on Earth", "zh": "生物多样性", "example": "Healthy wetlands support biodiversity."},
+      {"word": "monitor", "part": "verb", "en": "to watch or check something over time", "zh": "监测；持续观察", "example": "Scientists monitor air and water quality."},
+      {"word": "alert", "part": "noun", "en": "a warning about a possible problem or danger", "zh": "警报；提醒", "example": "The team sent an alert when it found a gas leak."},
+      {"word": "repair", "part": "verb", "en": "to fix something that is broken or damaged", "zh": "修理；修复", "example": "Workers repaired the leak after receiving the alert."}
+    ],
+    "map": {
+      "kind": "Cause & effect",
+      "description": "The article links international cooperation and monitoring with specific environmental actions and outcomes.",
+      "nodes": [
+        {"x": 55, "y": 130, "w": 180, "h": 100, "label": "Countries cooperate", "detail": "Shared resolutions and a sea agreement"},
+        {"x": 300, "y": 65, "w": 185, "h": 100, "label": "Nature protection", "detail": "170,000+ km² under protection or better management"},
+        {"x": 300, "y": 205, "w": 185, "h": 100, "label": "Leak monitoring", "detail": "Alerts reach governments in 36 countries"},
+        {"x": 565, "y": 130, "w": 210, "h": 100, "label": "Observed results", "detail": "19 leaks repaired; protected places may benefit people"}
+      ],
+      "edges": [[0,1],[0,2],[1,3],[2,3]]
+    },
+    "questions": [
+      {"type": "choice", "question": "How many square kilometres of natural spaces came under protection or better management?", "options": ["More than 170,000", "About 17", "Exactly 2.3"], "answer": 0, "explanation": "UNEP reported more than 170,000 square kilometres."},
+      {"type": "choice", "question": "What happened after methane leak alerts were sent?", "options": ["At least 19 leaks were repaired", "All monitoring stopped", "The sea agreement ended"], "answer": 0, "explanation": "The report says alerts to governments led to the repair of at least 19 leaks."},
+      {"type": "short", "question": "Give one example of countries or groups working together to help nature.", "model": "Countries adopted shared decisions, supported a sea agreement, or acted on methane leak alerts.", "explanation": "Any one example from the article is acceptable."},
+      {"type": "grammar", "question": "Complete the sentence. “Natural spaces ___ in several ways.”", "options": ["protect", "are protected", "is protecting"], "answer": 1, "explanation": "“Natural spaces” is plural, and the sentence uses the present simple passive: “are + past participle”."}
+    ]
+  },
+  {
+    "id": "guangzhou-green-island",
+    "title": "A Green Island in Guangzhou’s City Center",
+    "subtitle": "A community project shows how small urban spaces can support local wildlife.",
+    "sourceTitle": "守护城芯生灵 共建美丽广州——市环保宣教中心等开展2026年国际生物多样性日主题宣传活动",
+    "sourceOrg": "Guangzhou Municipal Ecology and Environment Bureau",
+    "sourceDate": "2026-05-26",
+    "sourceUrl": "https://sthjj.gz.gov.cn/gkmlpt/content/10/10828/post_10828062.html",
+    "sourceLanguage": "Chinese",
+    "topics": ["Guangzhou local", "Environment", "Science"],
+    "level": "B1",
+    "audience": "PET · Junior secondary",
+    "minutes": 4,
+    "grammar": {
+      "name": "Relative clauses with that",
+      "note": "Use “that” to add information about a person, place, or thing.",
+      "examples": ["that keeps useful green space"]
+    },
+    "paragraphs": [
+      [
+        "Guangzhou's Tianhe District is finding ways to protect nature inside a busy city.",
+        "In a community in Zhujiang New Town, native plants have been kept and different kinds of plants grow together."
+      ],
+      [
+        "The green space supports 15 bird species and five butterfly species.",
+        "Volunteers help care for plants, watch birds, and keep the area clean."
+      ],
+      [
+        "Environmental teams also use sound-recording devices and cameras to monitor wildlife in nearby natural areas.",
+        "These efforts bring together public services, businesses, and residents.",
+        "A community that keeps useful green space can give city wildlife a place to live."
+      ]
+    ],
+    "vocabulary": [
+      {"word": "native", "part": "adjective", "en": "belonging naturally to a particular place", "zh": "本地的；原生的", "example": "Native plants can grow well in the local climate."},
+      {"word": "species", "part": "noun", "en": "a group of similar plants or animals", "zh": "物种", "example": "The wetland is home to many bird species."},
+      {"word": "volunteer", "part": "noun", "en": "a person who offers to help without being paid", "zh": "志愿者", "example": "A volunteer helped clean the park."},
+      {"word": "monitor", "part": "verb", "en": "to observe and check something over time", "zh": "监测；观察", "example": "Cameras monitor wildlife at night."},
+      {"word": "wildlife", "part": "noun", "en": "animals and plants living in nature", "zh": "野生动植物", "example": "The green area gives wildlife more room."}
+    ],
+    "map": {
+      "kind": "Cause & effect",
+      "description": "This map follows the local article from community actions to the wildlife recorded in the green space.",
+      "nodes": [
+        {"x": 55, "y": 130, "w": 185, "h": 105, "label": "Community actions", "detail": "Keep native plants; care for the area"},
+        {"x": 295, "y": 130, "w": 185, "h": 105, "label": "Urban green space", "detail": "A habitat inside Zhujiang New Town"},
+        {"x": 535, "y": 65, "w": 190, "h": 105, "label": "Wildlife recorded", "detail": "15 bird species and 5 butterfly species"},
+        {"x": 535, "y": 205, "w": 190, "h": 105, "label": "Ongoing care", "detail": "Volunteers and monitoring teams"},
+        {"x": 760, "y": 130, "w": 70, "h": 105, "label": "Shared work", "detail": "Residents, business, and public services"}
+      ],
+      "edges": [[0,1],[1,2],[1,3],[3,4]]
+    },
+    "questions": [
+      {"type": "choice", "question": "How many bird species does the article say the community green space supports?", "options": ["Five", "Fifteen", "One hundred and fifty"], "answer": 1, "explanation": "The source reports 15 bird species and five butterfly species."},
+      {"type": "choice", "question": "What do volunteers do?", "options": ["Care for plants and watch birds", "Build a new airport", "Move the wildlife to another city"], "answer": 0, "explanation": "The official Guangzhou article describes plant care, bird monitoring, and cleaning."},
+      {"type": "short", "question": "Name two groups that work together to support the local green space.", "model": "Volunteers and residents work with public services and businesses.", "explanation": "Accept any two groups mentioned in the article."},
+      {"type": "grammar", "question": "Choose the sentence with a correct relative clause.", "options": ["A community keeps that useful green space can help wildlife.", "A community that keeps useful green space can help wildlife.", "A community that keep useful green space can help wildlife."], "answer": 1, "explanation": "The relative clause “that keeps useful green space” describes “community.” The singular subject takes “keeps.”"}
+    ]
+  },
+  {
+    "id": "nansha-birding",
+    "title": "A Birdwatching Map Helps Visitors Find Wildlife",
+    "subtitle": "Guangzhou's Nansha wetland is inviting the public to watch migratory birds with care.",
+    "sourceTitle": "大湾区中央湿地全民观鸟季启幕，护鸟倡议发布与鸟类放归同步举行",
+    "sourceOrg": "Guangzhou Municipal Planning and Natural Resources Bureau",
+    "sourceDate": "2026-12-15",
+    "eventDate": "2026-12-04",
+    "sourceUrl": "https://ghzyj.gz.gov.cn/xwzx/gzdt/content/post_11152794.html",
+    "sourceLanguage": "Chinese",
+    "topics": ["Guangzhou local", "Environment", "Science"],
+    "level": "B1",
+    "audience": "PET · Junior secondary",
+    "minutes": 4,
+    "grammar": {
+      "name": "Infinitives of purpose",
+      "note": "Use “to + base verb” to explain why someone does something.",
+      "examples": ["to help visitors choose"]
+    },
+    "paragraphs": [
+      [
+        "On December 4, 2026, Nansha opened a public birdwatching season at the Greater Bay Area Central Wetland.",
+        "The event also introduced a special birdwatching map."
+      ],
+      [
+        "The map shows important birdwatching spots, good times to visit, and birds that people may see.",
+        "It also gives information about tides and how easy it is to reach each place.",
+        "Signs at the sites show common birds and tide information to help visitors choose when and where to watch."
+      ],
+      [
+        "At the event, local groups shared advice about protecting migratory birds and wetlands.",
+        "Ten organizations signed a wildlife-protection proposal.",
+        "Rescued birds were released after experts checked their health and confirmed they could live in the wild."
+      ],
+      [
+        "Visitors can enjoy nature while keeping a respectful distance from birds.",
+        "Careful planning can make birdwatching better for people and safer for wildlife."
+      ]
+    ],
+    "vocabulary": [
+      {"word": "migratory", "part": "adjective", "en": "moving from one place to another at different times of the year", "zh": "迁徙的", "example": "Migratory birds travel to find food and warmer weather."},
+      {"word": "wetland", "part": "noun", "en": "an area of land that is often covered with water", "zh": "湿地", "example": "Wetlands provide food and shelter for many birds."},
+      {"word": "tide", "part": "noun", "en": "the regular rise and fall of the sea", "zh": "潮汐", "example": "The tide can change the best time to visit the shore."},
+      {"word": "release", "part": "verb", "en": "to let a person or animal go free", "zh": "放归；释放", "example": "Rescued birds were released when they were healthy."},
+      {"word": "distance", "part": "noun", "en": "the amount of space between two places or people", "zh": "距离", "example": "Visitors should keep a safe distance from wild birds."}
+    ],
+    "map": {
+      "kind": "Process",
+      "description": "The map follows a visitor's birdwatching experience from using local information to protecting wildlife.",
+      "nodes": [
+        {"x": 65, "y": 130, "w": 180, "h": 105, "label": "Check the map", "detail": "Bird spots, tides, access, and good visiting times"},
+        {"x": 305, "y": 130, "w": 180, "h": 105, "label": "Choose a place and time", "detail": "Use signs and local guidance"},
+        {"x": 545, "y": 65, "w": 180, "h": 105, "label": "Watch with care", "detail": "Keep a respectful distance"},
+        {"x": 545, "y": 205, "w": 180, "h": 105, "label": "Support protection", "detail": "Respect wetlands and migratory birds"},
+        {"x": 770, "y": 130, "w": 70, "h": 105, "label": "Safer habitat", "detail": "People and wildlife share the wetland"}
+      ],
+      "edges": [[0,1],[1,2],[1,3],[2,4],[3,4]]
+    },
+    "questions": [
+      {"type": "choice", "question": "What information does the birdwatching map show?", "options": ["Bird spots and good times to visit", "Restaurant prices", "Train timetables"], "answer": 0, "explanation": "The official report says the map gives birdwatching spots, best times, bird species, tides, and access information."},
+      {"type": "choice", "question": "When were the rescued birds released?", "options": ["After experts checked their health and ability to live in the wild", "Before anyone checked them", "Only after a public vote"], "answer": 0, "explanation": "The birds were released after professional care and health checks."},
+      {"type": "short", "question": "Give one way visitors can help protect birds while watching them.", "model": "They can keep a respectful distance and avoid disturbing the birds.", "explanation": "The source asks visitors to watch birds in a civilized way and keep a proper distance."},
+      {"type": "grammar", "question": "Complete the sentence. “The map gives tide information ___ visitors choose when to go.”", "options": ["to help", "helping to", "for helped"], "answer": 0, "explanation": "Use the infinitive “to help” to give the purpose of the information."}
+    ]
+  },
+  {
+    "id": "roman-first-images",
+    "title": "A Telescope Takes a Wider Look at Space",
+    "subtitle": "NASA's Roman telescope combines a broad view with detailed images of the universe.",
+    "sourceTitle": "NASA Releases First Images From Nancy Grace Roman Space Telescope",
+    "sourceOrg": "NASA",
+    "sourceDate": "2026-12-07",
+    "sourceUrl": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
+    "topics": ["Science", "World society"],
+    "level": "B2",
+    "audience": "PET · Extension reading",
+    "minutes": 5,
+    "grammar": {
+      "name": "Comparatives with while",
+      "note": "Use “while” to show a contrast between two facts or situations.",
+      "examples": ["while other telescopes needed more than a month"]
+    },
+    "paragraphs": [
+      [
+        "NASA's Nancy Grace Roman Space Telescope has shared its first images of the universe.",
+        "The images include stars, galaxies, and places where new stars are forming."
+      ],
+      [
+        "Roman can photograph a very large area of space while keeping many details clear.",
+        "For example, it made a detailed picture of the Carina Nebula in about nine hours, while other telescopes needed more than a month to photograph a similar area at a similar level of detail."
+      ],
+      [
+        "One Roman image of the center of the Milky Way combines 28 views and contains about 300 million stars.",
+        "Another image shows the Orion Nebula, a place where stars and planets are forming."
+      ],
+      [
+        "Roman's wide views help scientists see cosmic objects in context.",
+        "Its images and future observations can help researchers study how stars, planets, and galaxies change over time."
+      ]
+    ],
+    "vocabulary": [
+      {"word": "telescope", "part": "noun", "en": "a tool that makes faraway objects in space look closer", "zh": "望远镜", "example": "The telescope captured a detailed view of a nebula."},
+      {"word": "nebula", "part": "noun", "en": "a large cloud of gas and dust in space", "zh": "星云", "example": "New stars can form inside a nebula."},
+      {"word": "detail", "part": "noun", "en": "a small piece of information or a clear feature", "zh": "细节", "example": "The image shows details in the cloud of gas."},
+      {"word": "combine", "part": "verb", "en": "to put things together", "zh": "结合；合并", "example": "Scientists combine several views to make a larger picture."},
+      {"word": "context", "part": "noun", "en": "the situation or information that helps explain something", "zh": "背景；语境", "example": "A wide image gives scientists more context."}
+    ],
+    "map": {
+      "kind": "Compare & contrast",
+      "description": "The article compares Roman's panoramic speed with older observations, then shows what its wide images reveal.",
+      "nodes": [
+        {"x": 75, "y": 70, "w": 200, "h": 115, "label": "Roman telescope", "detail": "Wide area + fine detail; Carina image in about 9 hours"},
+        {"x": 75, "y": 220, "w": 200, "h": 115, "label": "Earlier observations", "detail": "Similar area and detail could take more than a month"},
+        {"x": 360, "y": 140, "w": 190, "h": 115, "label": "What Roman reveals", "detail": "Nebulae, stars, galaxies, and cosmic structure"},
+        {"x": 635, "y": 140, "w": 175, "h": 115, "label": "Why it matters", "detail": "Scientists can study objects in context and over time"}
+      ],
+      "edges": [[0,2],[1,2],[2,3]]
+    },
+    "questions": [
+      {"type": "choice", "question": "About how long did Roman take to make its Carina Nebula image?", "options": ["About nine hours", "One month", "One year"], "answer": 0, "explanation": "NASA says Roman assembled the image in nine hours."},
+      {"type": "choice", "question": "What does the Milky Way image contain?", "options": ["About 300 million stars", "Only one star", "No stars"], "answer": 0, "explanation": "The image combines 28 Roman views and contains about 300 million stars."},
+      {"type": "short", "question": "How can a wide view help scientists?", "model": "It helps them see objects in context and study how stars, planets, and galaxies change.", "explanation": "Accept answers mentioning the wider context or observing changes over time."},
+      {"type": "grammar", "question": "Choose the sentence that correctly contrasts the two telescopes.", "options": ["Roman finished in hours, while other telescopes needed more than a month.", "Roman finished in hours, because other telescopes needed more than a month.", "Roman finished in hours, so other telescopes needed more than a month."], "answer": 0, "explanation": "“While” introduces a contrast between Roman's imaging time and that of other telescopes."}
+    ]
+  },
+  {
+    "id": "chinese-cuisine-heritage",
+    "title": "Food Knowledge Is Shared Around the Table",
+    "subtitle": "UNESCO recognizes cooking knowledge and shared meals as living cultural heritage.",
+    "sourceTitle": "UNESCO inscribes 60 new cultural practices as Intangible Cultural Heritage",
+    "sourceOrg": "UNESCO",
+    "sourceDate": "2026-12-03",
+    "sourceUrl": "https://www.unesco.org/en/articles/unesco-inscribes-60-new-cultural-practices-intangible-cultural-heritage",
+    "topics": ["Chinese culture", "Education & culture", "World society"],
+    "level": "B1",
+    "audience": "PET · Junior secondary",
+    "minutes": 4,
+    "grammar": {
+      "name": "Present perfect passive",
+      "note": "Use has / have been + past participle to describe a completed action when its result matters now.",
+      "examples": ["has been added"]
+    },
+    "paragraphs": [
+      [
+        "Chinese cuisine has been added to UNESCO's Representative List of the Intangible Cultural Heritage of Humanity.",
+        "The decision was made in December 2026.",
+        "The recognition covers more than recipes."
+      ],
+      [
+        "The recognition covers knowledge and practices connected to preparing food, sharing meals, and enjoying food.",
+        "These practices carry community knowledge and help people express their culture."
+      ],
+      [
+        "Knowledge about food is passed from one generation to another.",
+        "This living heritage helps people keep community traditions and learn how different groups express their culture."
+      ],
+      [
+        "UNESCO also described many new heritage practices from around the world.",
+        "Some practices are shared by several countries, showing that cultural traditions can cross borders and encourage cooperation."
+      ]
+    ],
+    "vocabulary": [
+      {"word": "practice", "part": "noun", "en": "a way of doing something that people follow regularly", "zh": "做法；惯例", "example": "Sharing a meal can be an important community practice."},
+      {"word": "enjoyment", "part": "noun", "en": "the pleasure you get from doing or experiencing something", "zh": "享受；乐趣", "example": "People can share food for enjoyment."},
+      {"word": "heritage", "part": "noun", "en": "traditions and knowledge passed from earlier generations", "zh": "遗产；传统", "example": "Food can be part of a community's cultural heritage."},
+      {"word": "community", "part": "noun", "en": "people who live in the same area or share traditions", "zh": "社区；群体", "example": "Food can bring a community together."},
+      {"word": "cooperation", "part": "noun", "en": "working together to achieve something", "zh": "合作", "example": "Shared traditions can encourage cooperation."}
+    ],
+    "map": {
+      "kind": "Compare & contrast",
+      "description": "The article contrasts food heritage as practical knowledge with food as a way to connect families, communities, and countries.",
+      "nodes": [
+        {"x": 65, "y": 85, "w": 195, "h": 115, "label": "Food knowledge", "detail": "Ingredients, preparation, and cooking methods"},
+        {"x": 65, "y": 235, "w": 195, "h": 115, "label": "Social food traditions", "detail": "Shared meals at festivals and family events"},
+        {"x": 350, "y": 145, "w": 190, "h": 115, "label": "Living heritage", "detail": "Knowledge passed between generations"},
+        {"x": 635, "y": 145, "w": 180, "h": 115, "label": "Wider impact", "detail": "Community ties and cross-border cooperation"}
+      ],
+      "edges": [[0,2],[1,2],[2,3]]
+    },
+    "questions": [
+      {"type": "choice", "question": "What does the UNESCO recognition include?", "options": ["Only written recipes", "Cooking knowledge and sharing food", "Only restaurant buildings"], "answer": 1, "explanation": "UNESCO describes selecting, preparing, cooking, and sharing food as part of the heritage."},
+      {"type": "choice", "question": "What kinds of knowledge and practices does the UNESCO listing cover?", "options": ["Preparing, sharing, and enjoying food", "Only writing restaurant reviews", "Building kitchens"], "answer": 0, "explanation": "The UNESCO announcement describes knowledge and practices linked to preparing, sharing, and enjoying food."},
+      {"type": "short", "question": "How can food traditions help connect generations?", "model": "People can pass cooking knowledge and food customs from older generations to younger ones.", "explanation": "Accept answers about sharing knowledge or traditions between generations."},
+      {"type": "grammar", "question": "Complete the sentence. “Chinese cuisine ___ to UNESCO's heritage list.”", "options": ["has been added", "have added", "is add"], "answer": 0, "explanation": "Use the present perfect passive: “has been + past participle.” “Cuisine” is singular, so use “has.”"}
+    ]
+  }
+]

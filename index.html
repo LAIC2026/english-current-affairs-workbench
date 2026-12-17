@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f4f2ec">
+    <meta name="description" content="为 KET、PET 学生准备的官方来源英文时文阅读与练习工作台。">
+    <link rel="icon" href="data:,">
+    <title>英文时文工作台 · Fieldnotes</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar" aria-label="主导航">
+        <a class="brand" href="#" aria-label="英文时文工作台首页">
+          <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span>
+          <span class="brand-copy">
+            <strong>Fieldnotes</strong>
+            <small>ENGLISH CURRENT AFFAIRS</small>
+          </span>
+        </a>
+
+        <div class="sidebar-section">
+          <p class="sidebar-label">阅读空间</p>
+          <button class="nav-item is-active" type="button" data-view="all">
+            <span class="nav-icon">▤</span><span>全部文章</span><span class="nav-count" id="sidebar-total">06</span>
+          </button>
+          <button class="nav-item" type="button" data-view="saved">
+            <span class="nav-icon">♡</span><span>我的收藏</span><span class="nav-count" id="saved-total">00</span>
+          </button>
+        </div>
+
+        <div class="sidebar-section">
+          <p class="sidebar-label">主题导航</p>
+          <div class="topic-nav" id="topic-nav"></div>
+        </div>
+
+        <div class="sidebar-bottom">
+          <div class="update-card">
+            <span class="update-dot"></span>
+            <div>
+              <strong>官方来源样例库</strong>
+              <span id="review-date">核验日期 · 2026.12.17</span>
+            </div>
+          </div>
+          <button class="text-link" type="button" id="open-level-guide">CEFR 难度说明 <span>↗</span></button>
+        </div>
+      </aside>
+
+      <main class="main-area">
+        <header class="topbar">
+          <div class="breadcrumb"><span>学习资源</span><span class="crumb-slash">/</span><strong id="current-view-label">全部文章</strong></div>
+          <div class="top-actions">
+            <span class="edition-badge"><span class="edition-dot"></span> KET &amp; PET EDITION</span>
+            <button class="icon-button mobile-menu" type="button" id="mobile-menu" aria-label="打开导航">☰</button>
+          </div>
+        </header>
+
+        <section class="page-intro">
+          <div class="intro-copy">
+            <p class="eyebrow"><span class="eyebrow-line"></span> READ THE WORLD, ONE STORY AT A TIME</p>
+            <h1>英文时文<br><em>工作台</em></h1>
+            <p class="intro-text">从真实世界出发，用合适的英语读懂它。<br>每篇文章都有可靠来源、词汇、语法和思维地图。</p>
+          </div>
+          <div class="intro-side">
+            <div class="today-card">
+              <span class="today-label">本周阅读建议</span>
+              <div class="today-number">01<span> / 03</span></div>
+              <p>从一篇短文开始，读完后试着用自己的话复述。</p>
+              <div class="today-rule"><span></span></div>
+              <small>小步阅读 · 持续积累</small>
+            </div>
+            <div class="stamp" aria-hidden="true">
+              <span>READ</span><b>✳</b><span>THINK</span>
+            </div>
+          </div>
+        </section>
+
+        <section class="stats-row" aria-label="资料库概览">
+          <div class="stat-card"><span class="stat-icon stat-icon-olive">↗</span><div><strong id="article-count">06</strong><span>精选阅读</span></div></div>
+          <div class="stat-card"><span class="stat-icon stat-icon-blue">◎</span><div><strong id="topic-count">07</strong><span>主题方向</span></div></div>
+          <div class="stat-card"><span class="stat-icon stat-icon-coral">Aa</span><div><strong>3</strong><span>CEFR 难度</span></div></div>
+          <div class="stats-note"><span class="small-spark">✳</span><span>每篇改写都以原文事实为依据<br><strong>并保留官方原文链接</strong></span></div>
+        </section>
+
+        <section class="library-section" id="library-section">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">THE READING LIBRARY</p>
+              <h2>为好奇心挑一篇</h2>
+            </div>
+            <div class="section-note"><span class="tiny-check">✓</span> 仅收录官方与权威机构来源</div>
+          </div>
+
+          <div class="filter-panel" id="filter-panel">
+            <label class="search-field">
+              <span class="search-icon" aria-hidden="true">⌕</span>
+              <input type="search" id="search-input" placeholder="搜索文章、词汇或主题…" autocomplete="off">
+              <kbd>⌘ K</kbd>
+            </label>
+            <div class="filter-divider"></div>
+            <label class="filter-select-wrap">
+              <span class="filter-label">主题</span>
+              <select id="topic-filter"><option value="">所有主题</option></select>
+            </label>
+            <label class="filter-select-wrap">
+              <span class="filter-label">难度</span>
+              <select id="level-filter">
+                <option value="">全部等级</option>
+                <option value="A2">A2 · 绿色</option>
+                <option value="B1">B1 · 黄色</option>
+                <option value="B2">B2 · 红色</option>
+              </select>
+            </label>
+            <button class="date-toggle" type="button" id="date-toggle" aria-expanded="false">日期范围 <span>＋</span></button>
+            <label class="filter-select-wrap date-filter">
+              <span class="filter-label">从日期</span>
+              <input type="date" id="date-from" aria-label="发布日期起始日期">
+            </label>
+            <label class="filter-select-wrap date-filter">
+              <span class="filter-label">到日期</span>
+              <input type="date" id="date-to" aria-label="发布日期结束日期">
+            </label>
+            <label class="sort-wrap">
+              <span class="sr-only">排序</span>
+              <select id="sort-filter" aria-label="排序方式">
+                <option value="newest">最新优先</option>
+                <option value="oldest">最早优先</option>
+                <option value="level">按难度</option>
+              </select>
+            </label>
+            <button class="reset-filters" type="button" id="reset-filters" title="清除筛选" aria-label="清除筛选">↺</button>
+          </div>
+
+          <div class="results-line">
+            <p id="results-summary">显示 6 篇文章</p>
+            <p class="results-aside">点击任意文章，进入阅读与练习 <span>→</span></p>
+          </div>
+
+          <div class="article-grid" id="article-grid"></div>
+          <div class="empty-state" id="empty-state" hidden>
+            <div class="empty-icon">⌕</div>
+            <h3>没有找到匹配的文章</h3>
+            <p>试试调整主题、难度或发布日期范围。</p>
+            <button class="button button-secondary" type="button" id="empty-reset">清除筛选</button>
+          </div>
+        </section>
+
+        <footer class="site-footer">
+          <span>FIELDNOTES <span class="footer-dot">✳</span> A READING STUDIO FOR ESL LEARNERS</span>
+          <span>内容核验于 2026 年 12 月 17 日 · 这是本地样例资料库</span>
+        </footer>
+      </main>
+    </div>
+
+    <dialog class="lesson-dialog" id="lesson-dialog" aria-labelledby="lesson-title">
+      <div class="dialog-topline">
+        <button class="back-button" type="button" id="close-lesson"><span>←</span> 返回文章列表</button>
+        <div class="dialog-actions">
+          <button class="icon-button bookmark-button" type="button" id="lesson-bookmark" aria-label="收藏文章">♡</button>
+          <button class="icon-button close-icon" type="button" id="close-lesson-icon" aria-label="关闭">×</button>
+        </div>
+      </div>
+      <div class="lesson-scroll">
+        <div class="lesson-layout">
+          <article class="lesson-main">
+            <div id="lesson-meta"></div>
+            <h1 id="lesson-title"></h1>
+            <p class="lesson-subtitle" id="lesson-subtitle"></p>
+
+            <div class="lesson-source">
+              <span class="source-mark" aria-hidden="true">↗</span>
+              <div><small>BASED ON AN OFFICIAL SOURCE</small><a id="source-link" target="_blank" rel="noopener noreferrer"></a><span id="source-details"></span></div>
+              <span class="source-language" id="source-language"></span>
+            </div>
+
+            <div class="reader-tools">
+              <div class="reader-label"><span class="reader-wave">◖</span><span>跟读练习</span></div>
+              <div class="reader-controls">
+                <button class="play-button" type="button" id="play-article"><span id="play-icon">▶</span><span id="play-label">朗读全文</span></button>
+                <button class="pause-button" type="button" id="pause-article" disabled>Ⅱ <span>暂停</span></button>
+                <label class="speed-control"><span>语速</span><select id="speech-rate" aria-label="语速"><option value="0.75">0.75×</option><option value="0.9">0.9×</option><option value="1" selected>1×</option><option value="1.15">1.15×</option></select></label>
+              </div>
+              <span class="reader-status" id="reader-status">点句子可单独播放</span>
+            </div>
+
+            <div class="grammar-callout" id="grammar-callout">
+              <span class="grammar-icon">Aa</span>
+              <div><small>本篇目标语法</small><strong id="grammar-name"></strong><p id="grammar-note"></p></div>
+              <span class="grammar-hint">文中高亮</span>
+            </div>
+
+            <div class="article-reading" id="article-reading"></div>
+
+            <div class="source-note">
+              <span>✳</span>
+              <p>学习版为基于原文事实的英文改写，旨在帮助学习者阅读。涉及重要数据或结论时，请以原文为准。</p>
+            </div>
+
+            <section class="practice-section" id="practice-section">
+              <div class="subsection-heading">
+                <div><p class="eyebrow">CHECK YOUR UNDERSTANDING</p><h2>读后练习</h2></div>
+                <span class="question-total" id="question-total"></span>
+              </div>
+              <div class="question-list" id="question-list"></div>
+            </section>
+
+            <section class="export-panel">
+              <div class="export-heading"><span class="export-icon">⇩</span><div><strong>导出练习</strong><span>可下载 HTML，再打印或保存为 PDF</span></div></div>
+              <div class="export-actions">
+                <button class="button button-secondary" type="button" id="download-student">学生版 · 无答案</button>
+                <button class="button button-dark" type="button" id="download-teacher">教师版 · 含解析</button>
+              </div>
+              <div class="print-actions">
+                <button class="text-link" type="button" id="print-student">打印学生版</button><span>·</span><button class="text-link" type="button" id="print-teacher">打印教师版</button>
+              </div>
+            </section>
+          </article>
+
+          <aside class="lesson-aside">
+            <section class="aside-card vocab-card">
+              <div class="aside-heading"><div><p class="eyebrow">WORD NOTES</p><h2>生词卡</h2></div><span class="aside-count" id="vocab-count">05 WORDS</span></div>
+              <p class="aside-intro">点击单词，听听它的读音。</p>
+              <div class="vocab-list" id="vocab-list"></div>
+            </section>
+
+            <section class="aside-card map-card">
+              <div class="aside-heading"><div><p class="eyebrow">THINK VISUALLY</p><h2>Concept Map</h2></div><span class="map-type" id="map-type"></span></div>
+              <p class="map-description" id="map-description"></p>
+              <div class="map-canvas" id="map-canvas"></div>
+              <div class="map-actions">
+                <button class="button button-secondary button-small" type="button" id="download-blank-map">导出空白图</button>
+                <button class="text-link" type="button" id="print-blank-map">打印空白图</button>
+              </div>
+              <p class="map-hint">可横向滑动查看全图。空白版保留结构与箭头，供学生填写。</p>
+            </section>
+
+            <section class="aside-card level-card">
+              <div class="aside-heading"><div><p class="eyebrow">READING LEVEL</p><h2>难度参考</h2></div><span class="level-chip" id="level-chip"></span></div>
+              <p id="audience-label"></p>
+              <button class="text-link" type="button" id="level-guide-inline">查看判断标准 <span>↗</span></button>
+            </section>
+
+            <div class="aside-disclaimer">音频使用当前设备的浏览器语音。可用音色与逐句高亮效果因浏览器和系统而异。</div>
+          </aside>
+        </div>
+      </div>
+    </dialog>
+
+    <dialog class="guide-dialog" id="guide-dialog" aria-labelledby="guide-title">
+      <div class="guide-dialog-head"><div><p class="eyebrow">CEFR READING GUIDE</p><h2 id="guide-title">难度如何判断</h2></div><button class="icon-button close-icon" id="close-guide" type="button" aria-label="关闭">×</button></div>
+      <p class="guide-intro">颜色是教学参考。推荐学习阶段是一般建议，学生已有词汇量、阅读速度和背景知识也会影响实际难度。</p>
+      <div class="guide-levels">
+        <div class="guide-level guide-a2"><span class="guide-dot"></span><div><strong>A2 · 绿色</strong><p>常见词汇与短句为主，信息直接，文章结构清晰。适合 KET 阅读基础练习，通常推荐高年级小学或初中起步阶段。</p></div></div>
+        <div class="guide-level guide-b1"><span class="guide-dot"></span><div><strong>B1 · 黄色</strong><p>包含较多连接词、常用抽象词和复合句，读者需要理解因果、观点或主要细节。适合 PET 阶段阅读。</p></div></div>
+        <div class="guide-level guide-b2"><span class="guide-dot"></span><div><strong>B2 · 红色</strong><p>词汇更精确，句子信息更密集，需整合多处信息或理解隐含关系。可作为 PET 学生的拓展阅读。</p></div></div>
+      </div>
+      <div class="guide-footnote">判断时参考 CEFR 阅读描述，并综合考察篇幅、词频与术语、句法复杂度、信息密度和推断要求。此标签是本站的教学估计，不是 Cambridge English 的官方试题分级。</div>
+    </dialog>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>
